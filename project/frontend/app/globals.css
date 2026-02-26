@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .skeleton {
+    background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite linear;
+  }
+  .gradient-green {
+    background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  }
+  .btn-primary {
+    @apply bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors;
+  }
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-gray-50 text-gray-900; }
